@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy Policy — Battery BFF</title>
+  <meta name="description" content="Privacy Policy, Data Safety disclosures, and Data Deletion instructions for Battery BFF: Partner Battery (com.hafiz.batterybff).">
+  <link rel="canonical" href="https://batterybff.github.io/privacy.html">
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="./">
+        <img src="./assets/app-icon.jpg" alt="Battery BFF logo" width="36" height="36">
+        <span>Battery BFF</span>
+      </a>
+      <a class="btn btn-secondary btn-sm" href="./">Back to Home</a>
+    </div>
+  </header>
+
+  <main class="legal-main">
+    <div class="container">
+      <article class="legal-card">
+        <h1>Privacy Policy</h1>
+        <p class="legal-meta">Effective Date: November 29, 2026 · App Package: <code>com.hafiz.batterybff</code></p>
+
+        <p>
+          Battery BFF ("we", "our", or "the App") respects your privacy and is designed to share live battery
+          status between paired partners with minimal data collection. This Privacy Policy explains what data
+          is processed, how it is used, and your control over it in accordance with Google Play Console policies.
+        </p>
+
+        <h2>1. Information We Collect &amp; Process</h2>
+        <h3>a) Anonymous Pairing Identifier</h3>
+        <ul>
+          <li><strong>No Personal Account Needed:</strong> Battery BFF does not ask for your name, email address, phone number, or password.</li>
+          <li><strong>Firebase Anonymous Authentication:</strong> Upon setup, the App generates an anonymous unique ID (<code>uid</code>) and a temporary 6-digit pairing code so you can link with one chosen partner.</li>
+        </ul>
+
+        <h3>b) Device Battery Telemetry Shared With Your Partner</h3>
+        <ul>
+          <li>When paired, your device syncs battery percentage, charging status, power source, temperature, voltage, wattage, estimated health percentage, battery design capacity, manufacturer/model name, last sync timestamp, and optional user-triggered charge pings or mood presets to Firebase Realtime Database so your paired partner can view them in-app and via home-screen widgets.</li>
+        </ul>
+
+        <h3>c) Local-Only Storage On Your Device</h3>
+        <ul>
+          <li>7-day battery level/temperature/voltage chart history, 30-day charging session logs, battery health calibration samples, partner nicknames, alert thresholds, and theme preferences remain stored locally on your device using Android Room and <code>SharedPreferences</code>.</li>
+        </ul>
+
+        <h2>2. Permissions Used</h2>
+        <ul>
+          <li><strong><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>:</strong> Used to sync paired battery status via Firebase Realtime Database, serve ads via Google AdMob, and check for app updates.</li>
+          <li><strong><code>POST_NOTIFICATIONS</code> (Optional, Android 13+):</strong> Used only when enabled for low-battery alerts, 80% charging alarms, and partner charge pings.</li>
+          <li><strong>No Sensitive Tracking:</strong> Battery BFF never accesses GPS location, contacts, camera, microphone, SMS, call logs, or personal files.</li>
+        </ul>
+
+        <h2>3. Third-Party Services &amp; Advertising</h2>
+        <p>The App uses the following third-party SDKs, each governed by Google's privacy terms:</p>
+        <ul>
+          <li><strong>Google Firebase (Authentication &amp; Realtime Database):</strong> Anonymous session IDs and real-time partner battery sync (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy Information</a>).</li>
+          <li><strong>Google AdMob:</strong> Displays optional rewarded video ads and frequency-capped interstitial ads. AdMob may collect Advertising ID, IP-based coarse location, and diagnostics for ad delivery and fraud prevention (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>).</li>
+          <li><strong>Google Play In-App Updates:</strong> Checks Google Play for official app updates.</li>
+        </ul>
+
+        <h2>4. Data Retention, Unpairing &amp; Account Deletion</h2>
+        <ul>
+          <li><strong>Disconnect Anytime:</strong> Open <strong>Settings → Disconnect / Unpair</strong> in the App to immediately unlink from your partner and stop sharing live telemetry.</li>
+          <li><strong>Delete Local Data:</strong> Clearing app storage or uninstalling Battery BFF permanently erases all local Room history, charging sessions, and preferences.</li>
+          <li><strong>Request Cloud Data Deletion:</strong> To request deletion of an anonymous Firebase pairing record, email <a href="mailto:sirajulrahaman61@gmail.com?subject=Battery%20BFF%20Data%20Deletion%20Request">sirajulrahaman61@gmail.com</a> with your device pairing info or approximate install timeframe, and we will remove associated database records within 7 days.</li>
+        </ul>
+
+        <h2>5. Children's Privacy</h2>
+        <p>
+          Battery BFF is intended for general audiences (13+) and does not knowingly collect personal information from children under 13.
+        </p>
+
+        <h2>6. Changes &amp; Contact</h2>
+        <p>
+          Updates to this Privacy Policy will be posted on this page with an updated effective date. For privacy questions or policy inquiries, contact us at
+          <a href="mailto:sirajulrahaman61@gmail.com">sirajulrahaman61@gmail.com</a>.
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p class="footer-note">&copy; 2026 Battery BFF. <a href="mailto:sirajulrahaman61@gmail.com">sirajulrahaman61@gmail.com</a></p>
+      <ul class="footer-links">
+        <li><a href="./">Home</a></li>
+        <li><a href="./terms.html">Terms of Use</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=com.hafiz.batterybff" target="_blank" rel="noopener noreferrer">Google Play</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
