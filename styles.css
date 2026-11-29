@@ -151,7 +151,8 @@ a {
 }
 
 .brand img {
-  border-radius: 10px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
   display: block;
 }
 
