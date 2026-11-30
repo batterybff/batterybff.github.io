@@ -359,24 +359,28 @@ a {
 
 /* Gallery */
 .gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 24px;
   align-items: start;
 }
 
 .shot-card {
+  flex: 1 1 280px;
+  max-inline-size: 344px;
+  min-inline-size: 0;
   background: var(--bg-elevated);
   border: 1px solid var(--border);
   border-radius: 26px;
-  padding: 18px;
+  padding: 14px;
   margin: 0;
   text-align: center;
 }
 
 .phone-bezel {
-  border-radius: 20px;
-  overflow: hidden;
+  border-radius: 18px;
+  overflow: clip;
   border: 1px solid var(--border);
   background: var(--bg-soft);
   margin-bottom: 14px;
@@ -384,8 +388,9 @@ a {
 
 .phone-bezel img {
   display: block;
-  width: 100%;
-  height: auto;
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 9 / 16;
 }
 
 .shot-card figcaption {
@@ -629,7 +634,6 @@ a {
 @media (max-width: 900px) {
   .hero-grid,
   .bento-grid,
-  .gallery-grid,
   .steps-grid {
     grid-template-columns: 1fr;
   }
